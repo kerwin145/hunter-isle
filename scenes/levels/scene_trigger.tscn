@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ioc7l451fofe"]
+
+[ext_resource type="Script" uid="uid://u0lnsa1tykj" path="res://scripts/gameplay/levels/SceneTrigger.cs" id="1_etmfl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_06ddh"]
+size = Vector2(16, 16)
+
+[node name="SceneTrigger" type="Area2D" unique_id=312022902]
+script = ExtResource("1_etmfl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1764059566]
+position = Vector2(8, 8)
+scale = Vector2(0.9, 0.9)
+shape = SubResource("RectangleShape2D_06ddh")

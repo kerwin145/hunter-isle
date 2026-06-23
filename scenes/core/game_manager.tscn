@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b8vbjxol4o5fa"]
+
+[ext_resource type="Script" uid="uid://egnr4h7yxgjy" path="res://scripts/core/GameManager.cs" id="1_lv3y2"]
+
+[node name="GameManager" type="Node" unique_id=506454781 node_paths=PackedStringArray("GameViewPort")]
+script = ExtResource("1_lv3y2")
+GameViewPort = NodePath("Control/SubViewportContainer/SubViewport")
+
+[node name="Control" type="Control" parent="." unique_id=1694132681]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="Control" unique_id=1591169071]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="Control/SubViewportContainer" unique_id=1283723855]
+handle_input_locally = false
+size = Vector2i(1152, 648)
+size_2d_override = Vector2i(1152, 648)
+size_2d_override_stretch = true
+render_target_update_mode = 4
